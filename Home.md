@@ -25,13 +25,12 @@ The code is on github at [github.com/b-com-software-basis/xpcf](github.com/b-com
         Checking that all required types are bound (implicitly or explicitly)
 * The only injection errors that can't be detected at compile time (and will be detected at run-time) are:
 * No code generation. Just include xpcf.h and link with the xpcf library.
-    Reduces the need of #includes. The header file of a component only includes the interfaces exposed by the component. 
+* Reduces the need of #includes. The header file of a component only includes the interfaces exposed by the component. 
+The implementation classes and the interfaces that the component doesn't expose (for example, private interfaces that the client code doesn't need to know about) don't need to be included. So after changing the implementation of a component (as long as the interfaces exposed by the component remain the same) only the component itself needs to be re-compiled. A component can implement new interfaces : the client code doesn't need to be rebuilt, it remains binary compatible. This makes compilation of large projects much faster than an include-all-the-classes-I-use approach.
 
-The implementation classes and the interfaces that the component doesn't expose (for example, private interfaces that the client code doesn't need to know about) don't need to be included. So after changing the binding of a type in a component (as long as the interfaces exposed by the component remain the same) only the component itself needs to be re-compiled. Any components and injectors that use that component don't need to. This makes compilation of large projects much faster than an include-all-the-classes-I-need-to-inject approach.
+* Helps with binary compatibility: as a consequence of the previous point, since the client code doesn't include the implementation classes (not even the header files) if the interfaces exported by the component didn't change the compiled client code is binary compatible with the new implementation.
 
-    Helps with binary compatibility: as a consequence of the previous point, since the client code doesn't include the implementation classes (not even the header files) if the interfaces exported by the component didn't change the compiled client code is binary compatible with the new implementation.
-
-    Conditional injection based on runtime conditions. This allows to decide what to inject based on e.g. flags passed to the executable or an XML file loaded at runtime.
+* Conditional injection based on runtime conditions. This allows to decide what to inject based on e.g. flags passed to the executable or an XML file loaded at runtime.
 
 Eager to get started? Jump to the Getting started page of the tutorial.
 
@@ -43,4 +42,4 @@ Rejected features
 The code is released under the Apache 2.0 license. See the COPYING file for more details.
 
 ## Contact information
-Currently LoïcTouraine (loic.touraine@gmail.com) is the only regular developer of this project.
+Currently Loïc Touraine (loic.touraine@gmail.com) is the only regular developer of this project.
