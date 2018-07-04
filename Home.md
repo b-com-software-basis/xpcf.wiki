@@ -1,4 +1,4 @@
-What is XPCF ?
+# What is XPCF ?
 
 XPCF stands for "Cross-Platform Component Framework"
 
@@ -18,7 +18,7 @@ Modules can later be introspected to figure out the components they provide.
 
 The code is on github at [github.com/b-com-software-basis/xpcf](github.com/b-com-software-basis/xpcf).
 
-Features
+# Features
 
     Main features:
         Binding of a type to an interface
@@ -41,8 +41,9 @@ Eager to get started? Jump to the Getting started page of the tutorial.
 Look at the examples/ directory in the source tree for example code, or see the FAQ page for more information.
 Rejected features
 
-License
+# License
 
 The code is released under the Apache 2.0 license. See the COPYING file for more details.
 
+# Contact information
 Currently LoïcTouraine (loic.touraine@gmail.com) is the only regular developer of this project.
