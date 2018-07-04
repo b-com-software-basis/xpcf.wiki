@@ -19,8 +19,7 @@ Modules can later be introspected to figure out the components they provide.
 The code is on github at [github.com/b-com-software-basis/xpcf](github.com/b-com-software-basis/xpcf).
 
 ## Features
-
-    * Main features:
+* Main features:
         Binding of a type to an interface
     Unlike most component frameworks, most checks are done at compile time, so that errors can be caught early. Some examples of checks done at compile time:
         Checking that all required types are bound (implicitly or explicitly)
