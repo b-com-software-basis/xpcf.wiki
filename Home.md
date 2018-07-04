@@ -20,12 +20,11 @@ The code is on github at [github.com/b-com-software-basis/xpcf](github.com/b-com
 
 ## Features
 * Main features:
-        Binding of a type to an interface
-    Unlike most component frameworks, most checks are done at compile time, so that errors can be caught early. Some examples of checks done at compile time:
+     *   Binding of a type to an interface
+* Unlike most component frameworks, most checks are done at compile time, so that errors can be caught early. Some examples of checks done at compile time:
         Checking that all required types are bound (implicitly or explicitly)
-    The only injection errors that can't be detected at compile time (and will be detected at run-time) are:
-
-    No code generation. Just include xpcf.h and link with the xpcf library.
+* The only injection errors that can't be detected at compile time (and will be detected at run-time) are:
+* No code generation. Just include xpcf.h and link with the xpcf library.
     Reduces the need of #includes. The header file of a component only includes the interfaces exposed by the component. 
 
 The implementation classes and the interfaces that the component doesn't expose (for example, private interfaces that the client code doesn't need to know about) don't need to be included. So after changing the binding of a type in a component (as long as the interfaces exposed by the component remain the same) only the component itself needs to be re-compiled. Any components and injectors that use that component don't need to. This makes compilation of large projects much faster than an include-all-the-classes-I-need-to-inject approach.
