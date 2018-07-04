@@ -39,7 +39,7 @@ Rejected features
 
 ## License
 
-The code is released under the Apache 2.0 license. See the LICENSE.md file for more details.
+The code is released under the Apache 2.0 license. See the [LICENSE.md](https://github.com/b-com-software-basis/xpcf/blob/master/LICENSE.md) file for more details.
 
 ## Contact information
 Currently Loïc Touraine (loic.touraine@gmail.com) is the only regular developer of this project.
