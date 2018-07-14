@@ -34,8 +34,7 @@ The implementation classes and the interfaces that the component doesn't expose 
 
 Eager to get started? Jump to the Getting started page of the tutorial.
 
-Look at the examples/ directory in the source tree for example code, or see the FAQ page for more information.
-Rejected features
+Look at the sampleComponent/ directory in the source tree for components sample code, or see the FAQ page for more information.
 
 ## License
 
